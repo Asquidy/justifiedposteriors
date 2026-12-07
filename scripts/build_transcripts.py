@@ -291,6 +291,10 @@ def parse_html(raw):
             break
     if start is None:
         return None, [], blocks
+    # A timed chapter heading can introduce the very first speaker turn.
+    if start > 0 and blocks[start - 1][0] in ("h1", "h2", "h3", "h4"):
+        if strip_header_ts(blocks[start - 1][1])[1] == 0:
+            start -= 1
     # if an explicit "Transcript" heading appears after start, restart there
     for i in range(start, len(blocks)):
         tag, text = blocks[i]
