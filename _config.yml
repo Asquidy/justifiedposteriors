@@ -53,6 +53,7 @@ exclude:
   - Gemfile.lock
   - README.md
   - CLAUDE.md
+  - CONTRIBUTING.md
   - transcripts
   - scripts
   - party-poll
