@@ -2036,6 +2036,14 @@ p {
   border: 0;
 }
 
+.transcript-video__caption {
+  margin: calc(var(--space-sm) - var(--space-lg)) 0 var(--space-lg);
+  font-size: 0.9rem;
+  font-style: italic;
+  text-align: center;
+  color: var(--color-ink-muted);
+}
+
 .transcript-note {
   font-size: 0.9rem;
   font-style: italic;
