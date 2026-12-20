@@ -35,7 +35,8 @@ layout: default
           referrerpolicy="strict-origin-when-cross-origin"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen></iframe>
-      </div>
+      </div>{% if page.video_caption and page.video_caption != "" %}
+      <p class="transcript-video__caption">{{ page.video_caption }}</p>{% endif %}
 {% endif %}
 
     {% unless page.speaker_labels %}
